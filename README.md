@@ -18,9 +18,9 @@ Welcome to my GitHub profile!
 
 #### 🔭 Latest releases I've contributed to
 
+- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.20.0](https://github.com/goharbor/harbor-helm/releases/tag/v1.20.0), today) - The helm chart to deploy Harbor
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.6](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.6), 1 day ago) - ArgoProj Helm Charts
 - [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) ([pgadmin4-1.72.0](https://github.com/rowanruseler/helm-charts/releases/tag/pgadmin4-1.72.0), 3 weeks ago) -  Curated applications for Kubernetes
-- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.19.4](https://github.com/goharbor/harbor-helm/releases/tag/v1.19.4), 1 month ago) - The helm chart to deploy Harbor
 
 #### 🔨 My recent Pull Requests
 
