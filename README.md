@@ -18,8 +18,8 @@ Welcome to my GitHub profile!
 
 #### 🔭 Latest releases I've contributed to
 
-- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 1 day ago) - The helm chart to deploy Harbor
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.9](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.9), 1 day ago) - ArgoProj Helm Charts
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argocd-image-updater-1.5.2](https://github.com/argoproj/argo-helm/releases/tag/argocd-image-updater-1.5.2), today) - ArgoProj Helm Charts
+- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 2 days ago) - The helm chart to deploy Harbor
 - [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) ([pgadmin4-1.72.0](https://github.com/rowanruseler/helm-charts/releases/tag/pgadmin4-1.72.0), 4 weeks ago) -  Curated applications for Kubernetes
 
 #### 🔨 My recent Pull Requests
@@ -32,13 +32,13 @@ Welcome to my GitHub profile!
 
 #### ⭐ Recent Stars
 
-- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs (4 days ago)
-- [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (5 days ago)
-- [aproli90/codelegate](https://github.com/aproli90/codelegate) -  (6 days ago)
+- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs (5 days ago)
+- [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (6 days ago)
+- [aproli90/codelegate](https://github.com/aproli90/codelegate) -  (1 week ago)
 - [kagent-dev/kagent](https://github.com/kagent-dev/kagent) - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord (1 week ago)
 - [isindir/sops-secrets-operator](https://github.com/isindir/sops-secrets-operator) - Kubernetes SOPS secrets operator (3 weeks ago)
-- [storytold/wordcraft](https://github.com/storytold/wordcraft) - WordCraft: an open-source, clean-room word processor in pure Rust (3 weeks ago)
-- [wemove/read2burn](https://github.com/wemove/read2burn) - Easy-to-use tool for sharing secrets more safely. (4 weeks ago)
+- [storytold/wordcraft](https://github.com/storytold/wordcraft) - WordCraft: an open-source, clean-room word processor in pure Rust (4 weeks ago)
+- [wemove/read2burn](https://github.com/wemove/read2burn) - Easy-to-use tool for sharing secrets more safely. (1 month ago)
 - [ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi) - One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT. (1 month ago)
 - [paulip114/sre-practice-skills](https://github.com/paulip114/sre-practice-skills) - SRE Practice Skills for Claude Code (1 month ago)
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (2 months ago)
