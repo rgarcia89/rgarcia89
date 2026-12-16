@@ -13,13 +13,13 @@ Welcome to my GitHub profile!
 
 - [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) -  Curated applications for Kubernetes (1 month ago)
 - [argoproj/argo-helm](https://github.com/argoproj/argo-helm) - ArgoProj Helm Charts (1 month ago)
-- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) - The helm chart to deploy Harbor (10 months ago)
+- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) - The helm chart to deploy Harbor (11 months ago)
 - [rgarcia89/helm-intro](https://github.com/rgarcia89/helm-intro) -  (11 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.12](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.12), 1 day ago) - ArgoProj Helm Charts
-- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 5 days ago) - The helm chart to deploy Harbor
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-events-2.4.30](https://github.com/argoproj/argo-helm/releases/tag/argo-events-2.4.30), 1 day ago) - ArgoProj Helm Charts
+- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 6 days ago) - The helm chart to deploy Harbor
 - [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) ([pgadmin4-1.72.0](https://github.com/rowanruseler/helm-charts/releases/tag/pgadmin4-1.72.0), 1 month ago) -  Curated applications for Kubernetes
 
 #### 🔨 My recent Pull Requests
@@ -35,7 +35,7 @@ Welcome to my GitHub profile!
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs (1 week ago)
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (1 week ago)
 - [aproli90/codelegate](https://github.com/aproli90/codelegate) -  (1 week ago)
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord (1 week ago)
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord (2 weeks ago)
 - [isindir/sops-secrets-operator](https://github.com/isindir/sops-secrets-operator) - Kubernetes SOPS secrets operator (1 month ago)
 - [storytold/wordcraft](https://github.com/storytold/wordcraft) - WordCraft: an open-source, clean-room word processor in pure Rust (1 month ago)
 - [wemove/read2burn](https://github.com/wemove/read2burn) - Easy-to-use tool for sharing secrets more safely. (1 month ago)
