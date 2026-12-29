@@ -32,7 +32,7 @@ Welcome to my GitHub profile!
 
 #### ⭐ Recent Stars
 
-- [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) - Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, XMLTV TV guide, remote and touch, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription. (1 day ago)
+- [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) - TVphile (formerly Tiviate): free, open-source IPTV player for Android TV, Google TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, Stalker, XMLTV TV guide, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription. (1 day ago)
 - [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 day ago)
 - [b44x/mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans. (2 days ago)
 - [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) - CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance &amp; Audit, TPRM, BIA, Privacy, and Reporting. It supports 200&#43; global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA, GDPR, HIPAA, CMMC, and more. (1 week ago)
