@@ -18,13 +18,13 @@ Welcome to my GitHub profile!
 
 #### 🔭 Latest releases I've contributed to
 
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), 4 days ago) - ArgoProj Helm Charts
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.20.14](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.20.14), 5 days ago) - ArgoProj Helm Charts
 - [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 2 weeks ago) - The helm chart to deploy Harbor
 - [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) ([pgadmin4-1.72.0](https://github.com/rowanruseler/helm-charts/releases/tag/pgadmin4-1.72.0), 1 month ago) -  Curated applications for Kubernetes
 
 #### 🔨 My recent Pull Requests
 
-- [fix(argo-cd): do not derive HTTPRoute hostnames from ListenerSet](https://github.com/argoproj/argo-helm/pull/4183) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (1 month ago)
+- [fix(argo-cd): do not derive HTTPRoute hostnames from ListenerSet](https://github.com/argoproj/argo-helm/pull/4183) on [argoproj/argo-helm](https://github.com/argoproj/argo-helm) (2 months ago)
 - [[pgadmin4] feat: add Gateway API ListenerSet support](https://github.com/rowanruseler/helm-charts/pull/442) on [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) (2 months ago)
 - [[loki] add gateway API ListenerSet support for routes in Loki chart](https://github.com/grafana-community/helm-charts/pull/946) on [grafana-community/helm-charts](https://github.com/grafana-community/helm-charts) (2 months ago)
 - [[kube-prometheus-stack] Make namespace selector operator configurable](https://github.com/prometheus-community/helm-charts/pull/5742) on [prometheus-community/helm-charts](https://github.com/prometheus-community/helm-charts) (2 years ago)
@@ -32,9 +32,9 @@ Welcome to my GitHub profile!
 
 #### ⭐ Recent Stars
 
-- [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) - Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, XMLTV TV guide, remote and touch, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription. (today)
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (today)
-- [b44x/mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans. (1 day ago)
+- [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) - Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, XMLTV TV guide, remote and touch, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription. (1 day ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (1 day ago)
+- [b44x/mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans. (2 days ago)
 - [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) - CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance &amp; Audit, TPRM, BIA, Privacy, and Reporting. It supports 200&#43; global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA, GDPR, HIPAA, CMMC, and more. (1 week ago)
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs (3 weeks ago)
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (3 weeks ago)
