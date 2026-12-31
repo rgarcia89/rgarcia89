@@ -18,8 +18,8 @@ Welcome to my GitHub profile!
 
 #### 🔭 Latest releases I've contributed to
 
-- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), today) - ArgoProj Helm Charts
-- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 2 weeks ago) - The helm chart to deploy Harbor
+- [argoproj/argo-helm](https://github.com/argoproj/argo-helm) ([argo-cd-10.21.2](https://github.com/argoproj/argo-helm/releases/tag/argo-cd-10.21.2), 1 day ago) - ArgoProj Helm Charts
+- [goharbor/harbor-helm](https://github.com/goharbor/harbor-helm) ([v1.18.6](https://github.com/goharbor/harbor-helm/releases/tag/v1.18.6), 3 weeks ago) - The helm chart to deploy Harbor
 - [rowanruseler/helm-charts](https://github.com/rowanruseler/helm-charts) ([pgadmin4-1.72.0](https://github.com/rowanruseler/helm-charts/releases/tag/pgadmin4-1.72.0), 1 month ago) -  Curated applications for Kubernetes
 
 #### 🔨 My recent Pull Requests
@@ -32,9 +32,9 @@ Welcome to my GitHub profile!
 
 #### ⭐ Recent Stars
 
-- [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) - TVphile (formerly Tiviate): free, open-source IPTV player for Android TV, Google TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, Stalker, XMLTV TV guide, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription. (2 days ago)
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (2 days ago)
-- [b44x/mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans. (3 days ago)
+- [Amitk2108/tiviate](https://github.com/Amitk2108/tiviate) - TVphile (formerly Tiviate): free, open-source IPTV player for Android TV, Google TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, Stalker, XMLTV TV guide, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription. (3 days ago)
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust (3 days ago)
+- [b44x/mir4ge-nginx](https://github.com/b44x/mir4ge-nginx) - nginx module that sets honeypot traps for web scanners and AI pentest agents: believable decoy files, 404-burst detection, payload signatures and silent tarpit bans. (4 days ago)
 - [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) - CISO Assistant is a one-stop-shop GRC platform for Risk Management, AppSec, Compliance &amp; Audit, TPRM, BIA, Privacy, and Reporting. It supports 200&#43; global frameworks with automatic control mapping, including ISO 27001, NIST CSF, SOC 2, CIS, PCI DSS, NIS2, DORA, GDPR, HIPAA, CMMC, and more. (1 week ago)
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs (3 weeks ago)
 - [agent-substrate/substrate](https://github.com/agent-substrate/substrate) - Agent Substrate: the core system (3 weeks ago)
@@ -45,11 +45,11 @@ Welcome to my GitHub profile!
 
 #### 👯 Check out some of my recent followers
 
+- [nbajpai-code](https://github.com/nbajpai-code)
 - [ismaildem](https://github.com/ismaildem)
 - [sbreitf1](https://github.com/sbreitf1)
 - [patrick-adams-git](https://github.com/patrick-adams-git)
 - [AudMonte01](https://github.com/AudMonte01)
-- [bludnic](https://github.com/bludnic)
 
 #### 💬 Feedback
 
